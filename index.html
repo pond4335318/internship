@@ -1,482 +1,433 @@
 <!DOCTYPE html>
-<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ผลสำรวจความต้องการอบรมเตรียมความพร้อมฝึกงาน 2569</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600&family=Noto+Serif+Thai:wght@400&display=swap">
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ฝึกงาน 2569 · นักศึกษาอยากเตรียมตัวด้วยอะไร</title>
+<meta name="description" content="สรุปผลแบบสำรวจความต้องการอบรมเตรียมความพร้อมก่อนฝึกงาน ปี 2569 คณะเศรษฐศาสตร์ ม.อ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Thai+Looped:wght@400;500;600&display=swap">
 <style>
-.sv{max-width:1040px;margin:0 auto;font-family:var(--font-anthropic-sans),"Sarabun","Noto Sans Thai",sans-serif;color:var(--color-fg);line-height:1.6}
-.sv *{box-sizing:border-box}
-/* hero */
-.sv-hero{position:relative;overflow:hidden;border-radius:calc(var(--cds-radius) * 2);padding:clamp(22px,4vw,44px);margin-bottom:var(--cds-pad-xl);background:linear-gradient(135deg,color-mix(in srgb,var(--sv-c0) 16%,var(--color-panel)) 0%,var(--color-panel) 60%,color-mix(in srgb,var(--sv-c1) 12%,var(--color-panel)) 100%);border:1px solid var(--color-border-line)}
-.sv-hero::after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;background:color-mix(in srgb,var(--sv-c0) 10%,transparent);pointer-events:none}
-.sv-eyebrow{display:inline-block;font-size:var(--cds-font-size-caption);padding:3px 12px;border-radius:999px;background:var(--color-bg);border:1px solid var(--color-border-line);color:var(--color-fg-muted);margin-bottom:var(--cds-gap-md)}
-.sv-title{font-family:var(--font-anthropic-serif),"Noto Serif Thai",serif;font-weight:400;font-size:clamp(28px,5vw,48px);line-height:1.18;margin:0 0 var(--cds-gap-md);max-width:18em}
-.sv-lede{font-size:clamp(15px,1.8vw,18px);color:var(--color-fg-muted);margin:0 0 var(--cds-pad-lg);max-width:44em}
-.sv-lede b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
-.sv-stats{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md)}
-.sv-stat{background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:10px 16px;min-width:140px}
-.sv-stat-n{font-family:var(--font-anthropic-serif),serif;font-size:28px;line-height:1.1;font-variant-numeric:tabular-nums;display:block}
-.sv-stat-l{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-/* section */
-.sv-sec{margin:0 0 calc(var(--cds-pad-xl) * 1.4)}
-.sv-kicker{font-size:var(--cds-font-size-caption);color:var(--sv-c0);font-weight:var(--cds-font-weight-medium);letter-spacing:.04em;margin-bottom:2px}
-.sv-h2{font-size:clamp(20px,2.6vw,26px);font-weight:var(--cds-font-weight-medium);line-height:1.3;margin:0 0 var(--cds-gap-xs)}
-.sv-ans{font-size:var(--cds-font-size-body);color:var(--color-fg-muted);margin:0 0 var(--cds-gap-lg);max-width:62em}
-.sv-ans b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
-.sv-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:calc(var(--cds-radius) * 1.5);padding:var(--cds-pad-lg)}
-.sv-chart{position:relative;min-height:110px}
-/* podium */
-.sv-podium{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:var(--cds-gap-md);min-height:180px}
-.sv-pod{position:relative;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:calc(var(--cds-radius) * 1.5);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:6px}
-.sv-pod-1{border-color:color-mix(in srgb,var(--sv-c0) 55%,var(--color-border-line));box-shadow:0 6px 24px -12px color-mix(in srgb,var(--sv-c0) 60%,transparent)}
-.sv-pod-top{display:flex;align-items:center;justify-content:space-between}
-.sv-medal{font-size:13px;font-weight:var(--cds-font-weight-medium);padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--sv-c0) 15%,transparent)}
-.sv-ico{font-size:30px;line-height:1}
-.sv-pod-l{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);line-height:1.35;min-height:2.7em}
-.sv-pod-n{font-family:var(--font-anthropic-serif),serif;font-size:44px;line-height:1;font-variant-numeric:tabular-nums}
-.sv-pod-s{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-.sv-meter{height:8px;border-radius:99px;background:color-mix(in srgb,var(--color-fg) 8%,transparent);overflow:hidden}
-.sv-meter > i{display:block;height:100%;border-radius:99px;background:var(--sv-c0);transform-origin:left}
-/* ranking */
-.sv-rk{display:grid;grid-template-columns:34px minmax(0,1fr);gap:2px 10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--color-border-line)}
-.sv-rk:last-child{border-bottom:0}
-.sv-rk-i{grid-row:span 2;font-size:22px;text-align:center}
-.sv-rk-h{display:flex;justify-content:space-between;gap:10px;font-size:var(--cds-font-size-body);line-height:1.35}
-.sv-rk-v{font-variant-numeric:tabular-nums;white-space:nowrap}
-.sv-rk-v b{font-weight:var(--cds-font-weight-medium)}
-.sv-rk-v small{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin-left:6px}
-.sv-bar{height:10px;border-radius:99px;background:color-mix(in srgb,var(--color-fg) 6%,transparent);overflow:hidden}
-.sv-bar > i{display:block;height:100%;border-radius:99px;transform-origin:left}
-.sv-half{display:block;height:1px}
-/* orgs */
-.sv-seg{display:flex;height:44px;border-radius:12px;overflow:hidden;margin-bottom:var(--cds-gap-lg)}
-.sv-seg > div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:var(--cds-font-weight-medium);font-size:14px;font-variant-numeric:tabular-nums;min-width:4px;transform-origin:left}
-.sv-orgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--cds-gap-md)}
-.sv-org{border-radius:var(--cds-radius);padding:12px 14px;background:var(--color-bg);border:1px solid var(--color-border-line)}
-.sv-org-h{display:flex;align-items:center;gap:8px;font-size:var(--cds-font-size-body)}
-.sv-dot{width:12px;height:12px;border-radius:4px;flex:none}
-.sv-org-n{font-family:var(--font-anthropic-serif),serif;font-size:30px;line-height:1.15;font-variant-numeric:tabular-nums}
-.sv-org-n small{font-family:var(--font-anthropic-sans),sans-serif;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-left:6px}
-.sv-org-s{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-/* org top3 */
-.sv-tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:var(--cds-gap-md);min-height:200px}
-.sv-tri-c{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:calc(var(--cds-radius) * 1.5);padding:var(--cds-pad-lg);border-top:4px solid var(--sv-accent)}
-.sv-tri-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
-.sv-tri-h b{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium)}
-.sv-tri-h span{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-.sv-tri-r{padding:7px 0}
-.sv-tri-t{display:flex;justify-content:space-between;gap:8px;font-size:var(--cds-font-size-body);margin-bottom:4px}
-.sv-tri-t b{font-variant-numeric:tabular-nums;font-weight:var(--cds-font-weight-medium)}
-.sv-tri-note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:8px}
-/* butterfly */
-.sv-legend{display:flex;justify-content:space-between;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:var(--cds-gap-md);flex-wrap:wrap}
-.sv-legend span{display:inline-flex;align-items:center;gap:6px}
-.sv-bf{padding:8px 0;border-bottom:1px dashed var(--color-border-line)}
-.sv-bf:last-child{border-bottom:0}
-.sv-bf-t{text-align:center;font-size:var(--cds-font-size-body);margin-bottom:6px;line-height:1.35}
-.sv-bf-gap{display:inline-block;font-size:11px;padding:1px 8px;border-radius:99px;margin-left:6px;vertical-align:1px;background:color-mix(in srgb,var(--color-fg) 8%,transparent);color:var(--color-fg-muted)}
-.sv-bf-gap.is-big{background:color-mix(in srgb,var(--color-warn) 22%,transparent);color:var(--color-fg)}
-.sv-bf-g{display:grid;grid-template-columns:1fr 1fr;gap:4px;align-items:center}
-.sv-bf-side{display:flex;align-items:center;gap:6px;height:16px}
-.sv-bf-l{flex-direction:row-reverse}
-.sv-bf-side i{display:block;height:100%;border-radius:4px}
-.sv-bf-side.sv-bf-l i{border-radius:4px 0 0 4px}
-.sv-bf-side:not(.sv-bf-l) i{border-radius:0 4px 4px 0}
-.sv-bf-side span{font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.sv-bf-side.is-lo{opacity:.55}
-/* pairs */
-.sv-pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--cds-gap-md);min-height:120px}
-.sv-pair{display:flex;align-items:center;gap:12px;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:12px 14px}
-.sv-pair-ic{font-size:20px;white-space:nowrap}
-.sv-pair-b{flex:1;min-width:0}
-.sv-pair-t{font-size:var(--cds-font-size-body);line-height:1.35}
-.sv-pair-s{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-.sv-pair-n{font-family:var(--font-anthropic-serif),serif;font-size:26px;font-variant-numeric:tabular-nums;line-height:1}
-/* plan */
-.sv-plan{display:grid;gap:var(--cds-gap-md)}
-.sv-step{display:grid;grid-template-columns:52px 1fr;gap:14px;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:calc(var(--cds-radius) * 1.5);padding:var(--cds-pad-lg)}
-.sv-step-n{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:26px;background:color-mix(in srgb,var(--sv-c0) 14%,transparent)}
-.sv-step h3{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 2px;line-height:1.35}
-.sv-step .sv-tag{display:inline-block;font-size:11px;padding:1px 9px;border-radius:99px;background:color-mix(in srgb,var(--sv-c0) 14%,transparent);margin-bottom:6px}
-.sv-step p{margin:0;color:var(--color-fg-muted)}
-.sv-step p b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
-.sv-foot{border-top:1px solid var(--color-border-line);padding-top:var(--cds-pad-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-.sv-tip{position:absolute;z-index:5;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:8px;padding:6px 10px;font-size:12px;line-height:1.45;max-width:240px}
-.sv-tip div{color:var(--cds-text-secondary)}
-.sv-err{color:var(--color-bad);font-size:var(--cds-font-size-caption)}
-@media (prefers-reduced-motion:no-preference){
-  .sv-anim .sv-bar > i,.sv-anim .sv-meter > i,.sv-anim .sv-seg > div,.sv-anim .sv-bf-side i{animation:sv-grow var(--cds-dur-slow,700ms) var(--cds-ease-out,ease-out) both}
-  .sv-anim .sv-bf-l i{transform-origin:right}
-  .sv-anim .sv-pod,.sv-anim .sv-tri-c,.sv-anim .sv-pair{animation:sv-up var(--cds-dur-slow,700ms) var(--cds-ease-out,ease-out) both}
-  @keyframes sv-grow{from{transform:scaleX(0)}}
-  @keyframes sv-up{from{opacity:0;transform:translateY(10px)}}
+:root{
+  --mint:#f2f8f8;--mint2:#e6f1f1;--ink:#06181c;--ink2:#37555c;--teal:#085f6e;--aqua:#85ced0;
+  --deep:#051417;--deep2:#0a2226;--deep3:#0f2d32;--line:rgba(133,206,208,.16);--txt:#eaf4f4;--txt2:#93abad;
+  --c-econ:#85ced0;--c-agri:#f2b872;--c3:#7fb6f5;--c4:#c39af0;
+  --head:"Anuphan",Inter,system-ui,sans-serif;--body:Inter,"Noto Sans Thai Looped",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
 }
-@media (max-width:520px){.sv-step{grid-template-columns:1fr}.sv-pod-n{font-size:38px}}
-@media print{.sv-card,.sv-pod,.sv-step,.sv-tri-c{break-inside:avoid}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--deep);-webkit-font-smoothing:antialiased;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 
-:root{--font-anthropic-sans:"Sarabun","Noto Sans Thai",system-ui,sans-serif;--font-anthropic-serif:"Noto Serif Thai","Sarabun",Georgia,serif;
---color-fg:#f2f0ec;--color-fg-muted:#a7a39b;--color-bg:#000000;--color-panel:#141416;--color-border-line:#2a2a2e;--color-warn:#e8a93a;--color-bad:#e5534b;
---cds-font-size-caption:13px;--cds-font-size-body:15px;--cds-font-size-heading:18px;--cds-font-size-title:30px;--cds-font-weight-medium:600;
---cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:18px;--cds-gap-xl:28px;--cds-pad-xs:4px;--cds-pad-sm:8px;--cds-pad-md:14px;--cds-pad-lg:20px;--cds-pad-xl:32px;--cds-radius:10px;
---cds-chart-muted:#4a4844;--cds-chart-reference:#8a857c;--cds-chart-grid:#2a2a2e;--cds-surface-popover:#1f1f22;--cds-border:#3a3a3f;--cds-shadow-popover:0 6px 20px rgba(0,0,0,.6);--cds-text-secondary:#b3afa7;--cds-dur-slow:700ms;--cds-ease-out:cubic-bezier(.2,.7,.2,1);color-scheme:dark}
-html,body{margin:0;background:var(--color-bg);color:var(--color-fg)}
-body{padding:24px 16px 48px}
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;transition:background .35s,backdrop-filter .35s,color .35s}
+.nav.is-solid{background:rgba(5,20,23,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--txt)}
+.nav-links{display:flex;gap:18px;font-size:14px;font-weight:500;color:inherit;opacity:.85}
+.nav-links a{text-decoration:none}
+.nav-links a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:15px;text-decoration:none}
+.brand i{width:22px;height:22px;border-radius:7px;border:2.5px solid currentColor;display:inline-block;position:relative}
+.brand i::after{content:"";position:absolute;right:-4px;bottom:-4px;width:6px;height:6px;border-radius:2px;background:var(--aqua)}
+.nav-cta{font-size:14px;font-weight:600;padding:8px 16px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;white-space:nowrap}
+.nav.is-solid .nav-cta{background:var(--aqua);color:var(--ink)}
+@media (max-width:760px){.nav-links{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;background:radial-gradient(120% 80% at 50% 0%,#fff 0%,var(--mint) 55%,var(--mint2) 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:110px 24px 80px;overflow:hidden}
+.hero-kicker{font-size:14px;font-weight:500;color:var(--teal);margin-bottom:18px;letter-spacing:.02em}
+.hero h1{font-family:var(--head);font-weight:700;font-size:clamp(44px,8.4vw,96px);line-height:1.08;letter-spacing:-.01em;margin:0;color:var(--ink)}
+.rot{display:block;width:100%;position:relative;height:1.35em;margin-top:.12em;font-family:var(--head);font-weight:700;font-size:clamp(24px,4.4vw,52px);color:var(--ink2)}
+.rot span{position:absolute;left:0;right:0;opacity:0;filter:blur(14px);transform:translateY(10px);transition:opacity .9s var(--ease),filter .9s var(--ease),transform .9s var(--ease)}
+.rot span.on{opacity:1;filter:blur(0);transform:none}
+.hero-pill{margin-top:38px;display:inline-flex;align-items:center;gap:12px;background:#fff;border:1px solid #dbe8e8;border-radius:999px;padding:10px 12px 10px 20px;box-shadow:0 10px 30px -14px rgba(6,24,28,.25);font-size:15px;color:var(--ink2)}
+.hero-pill b{color:var(--ink);font-weight:600}
+.hero-pill a{font-size:13px;font-weight:600;color:var(--teal);background:var(--mint);border:1px solid #d5e6e6;border-radius:999px;padding:5px 12px;text-decoration:none}
+.tags{position:absolute;right:max(24px,4vw);top:50%;transform:translateY(-30%);text-align:right;font-size:12.5px;line-height:2;color:#9fb5b7;list-style:none;margin:0;padding:0}
+.tags li{transition:color .5s,transform .5s}
+.tags li.on{color:var(--ink);transform:translateX(-6px)}
+@media (max-width:900px){.tags{display:none}}
+.chev{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:var(--ink2);text-decoration:none;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translate(-50%,6px)}}
+
+/* about (light) */
+.about{background:var(--mint2);padding:120px 0}
+.about-card{background:#fff;border-radius:28px;box-shadow:0 30px 60px -40px rgba(6,24,28,.35);display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center;padding:clamp(28px,6vw,72px)}
+.about-num{font-family:var(--head);font-weight:700;font-size:clamp(88px,14vw,168px);line-height:.9;color:var(--ink);font-variant-numeric:tabular-nums}
+.about-num small{display:block;font-family:var(--body);font-size:15px;font-weight:500;color:var(--ink2);margin-top:14px}
+.about-k{font-size:14px;font-weight:500;color:var(--teal);margin-bottom:10px}
+.about-p{font-size:clamp(17px,2vw,21px);line-height:1.75;color:var(--ink);font-style:italic;margin:0}
+.about-p b{font-style:normal;font-weight:600}
+.splits{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.split{border:1px solid #d9e7e7;border-radius:14px;padding:10px 14px;min-width:150px}
+.split b{display:block;font-family:var(--head);font-size:28px;line-height:1.1;font-variant-numeric:tabular-nums}
+.split span{font-size:13px;color:var(--ink2)}
+@media (max-width:760px){.about-card{grid-template-columns:1fr}}
+
+/* dark */
+.dark{background:linear-gradient(180deg,var(--deep) 0%,var(--deep2) 100%);color:var(--txt)}
+.sec{padding:110px 0}
+.big-q{min-height:70vh;display:grid;place-items:center;text-align:center;padding:120px 24px}
+.big-q h2{font-family:var(--head);font-weight:700;font-size:clamp(34px,6vw,72px);line-height:1.15;margin:0;color:rgba(255,255,255,.9);max-width:14em}
+.big-q p{color:var(--txt2);font-size:16px;margin:18px 0 0}
+.kick{font-size:13px;font-weight:600;color:var(--aqua);letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.h2{font-family:var(--head);font-weight:700;font-size:clamp(28px,4vw,44px);line-height:1.2;margin:0 0 10px;color:#fff}
+.lead{color:var(--txt2);font-size:16px;max-width:46em;margin:0 0 34px}
+.lead b{color:var(--txt);font-weight:600}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--line);border-radius:22px;padding:24px}
+
+/* podium */
+.pod{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:860px){.pod{grid-template-columns:1fr}}
+.pc{position:relative;overflow:hidden;border-radius:24px;padding:26px;border:1px solid var(--line);background:radial-gradient(120% 90% at 100% 0%,rgba(133,206,208,.16),transparent 60%),var(--deep3);min-height:300px;display:flex;flex-direction:column}
+.pc:first-child{border-color:rgba(133,206,208,.5);box-shadow:0 0 0 1px rgba(133,206,208,.15),0 30px 70px -40px rgba(133,206,208,.6)}
+.pc-top{display:flex;justify-content:space-between;align-items:center}
+.pc-rank{font-size:12px;font-weight:600;color:var(--ink);background:var(--aqua);border-radius:999px;padding:3px 10px}
+.pc:not(:first-child) .pc-rank{background:rgba(133,206,208,.18);color:var(--aqua)}
+.pc-ico{font-size:34px}
+.pc-l{font-family:var(--head);font-weight:600;font-size:19px;line-height:1.35;margin:22px 0 auto}
+.pc-n{font-family:var(--head);font-weight:700;font-size:clamp(56px,7vw,80px);line-height:1;margin-top:22px;font-variant-numeric:tabular-nums;color:#fff}
+.pc-n small{font-size:.42em;color:var(--txt2);margin-left:2px}
+.pc-s{color:var(--txt2);font-size:13px;margin-top:8px}
+.meter{height:6px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:14px}
+.meter i{display:block;height:100%;border-radius:9px;background:var(--aqua);width:0;transition:width 1.2s var(--ease)}
+
+/* ranking */
+.rk{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.rk:last-child{border-bottom:0}
+.rk-i{grid-row:span 2;font-size:24px;text-align:center}
+.rk-h{display:flex;justify-content:space-between;gap:12px;font-size:15.5px}
+.rk-v{white-space:nowrap;font-variant-numeric:tabular-nums}
+.rk-v b{font-weight:600;color:#fff}
+.rk-v small{color:var(--txt2);margin-left:8px;font-size:12.5px}
+.bar{position:relative;height:8px;border-radius:9px;background:rgba(255,255,255,.06)}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:9px;transition:width 1.1s var(--ease)}
+.bar .half{position:absolute;left:50%;top:-5px;bottom:-5px;border-left:1px dashed rgba(255,255,255,.25)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--txt2);margin-bottom:16px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px;vertical-align:0}
+
+/* orgs */
+.seg{display:flex;height:56px;border-radius:16px;overflow:hidden;margin-bottom:18px}
+.seg div{display:flex;align-items:center;justify-content:center;font-weight:600;color:var(--ink);font-size:15px;transform-origin:left;font-variant-numeric:tabular-nums;min-width:6px}
+.orgs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media (max-width:860px){.orgs{grid-template-columns:repeat(2,1fr)}}
+.org{border:1px solid var(--line);border-radius:18px;padding:16px 18px;background:rgba(255,255,255,.02)}
+.org-h{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--txt)}
+.org-h i{width:10px;height:10px;border-radius:3px}
+.org-n{font-family:var(--head);font-weight:700;font-size:40px;line-height:1.1;color:#fff;font-variant-numeric:tabular-nums}
+.org-n small{font-family:var(--body);font-size:13px;font-weight:400;color:var(--txt2);margin-left:6px}
+.org-s{font-size:12.5px;color:var(--txt2)}
+
+/* tri */
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:860px){.tri{grid-template-columns:1fr}}
+.tc{border-radius:22px;border:1px solid var(--line);padding:22px;background:var(--deep3);position:relative;overflow:hidden}
+.tc::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--acc)}
+.tc-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.tc-h b{font-family:var(--head);font-size:22px}
+.tc-h span{font-size:13px;color:var(--txt2)}
+.tc-r{padding:9px 0}
+.tc-t{display:flex;justify-content:space-between;gap:10px;font-size:15px;margin-bottom:6px}
+.tc-t b{font-variant-numeric:tabular-nums}
+.tc-note{font-size:12.5px;color:var(--txt2);margin-top:10px}
+
+/* butterfly */
+.bf{padding:12px 0;border-bottom:1px dashed var(--line)}
+.bf:last-child{border-bottom:0}
+.bf-t{text-align:center;font-size:15px;margin-bottom:8px}
+.gap{display:inline-block;font-size:11.5px;padding:1px 9px;border-radius:99px;margin-left:8px;background:rgba(255,255,255,.07);color:var(--txt2);vertical-align:1px}
+.gap.big{background:rgba(242,184,114,.18);color:var(--c-agri)}
+.bf-g{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.side{display:flex;align-items:center;gap:8px;height:18px}
+.side.l{flex-direction:row-reverse}
+.side i{display:block;height:100%;width:0;transition:width 1.1s var(--ease)}
+.side.l i{border-radius:6px 0 0 6px}
+.side.r i{border-radius:0 6px 6px 0}
+.side span{font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--txt)}
+.side.lo{opacity:.5}
+.bf-leg{display:flex;justify-content:space-between;font-size:13px;color:var(--txt2);margin-bottom:10px}
+
+/* pairs */
+.pairs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:860px){.pairs{grid-template-columns:1fr}}
+.pr{display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:18px;padding:16px 18px;background:rgba(255,255,255,.02)}
+.pr-ic{font-size:22px;white-space:nowrap}
+.pr-b{flex:1;min-width:0}
+.pr-t{font-size:14.5px;line-height:1.4}
+.pr-s{font-size:12.5px;color:var(--txt2)}
+.pr-n{font-family:var(--head);font-weight:700;font-size:34px;line-height:1;color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+
+/* plan rail */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(360px,82%);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 24px 24px;margin:0 -24px;scrollbar-width:thin;scrollbar-color:rgba(133,206,208,.4) transparent}
+.step{scroll-snap-align:start;border-radius:26px;border:1px solid var(--line);background:radial-gradient(110% 70% at 0% 0%,rgba(133,206,208,.14),transparent 55%),var(--deep3);padding:26px;min-height:360px;display:flex;flex-direction:column}
+.step-n{font-family:var(--head);font-weight:700;font-size:13px;color:var(--aqua);letter-spacing:.08em}
+.step-ic{font-size:46px;margin:18px 0 14px}
+.step h3{font-family:var(--head);font-weight:700;font-size:23px;line-height:1.3;margin:0 0 6px;color:#fff}
+.step-tag{display:inline-block;align-self:flex-start;font-size:12px;padding:2px 10px;border-radius:99px;background:rgba(133,206,208,.15);color:var(--aqua);margin-bottom:12px}
+.step p{color:var(--txt2);margin:0;font-size:15px}
+.step p b{color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
+.rail-hint{font-size:13px;color:var(--txt2);margin-top:-14px;margin-bottom:18px}
+
+/* footer */
+.foot{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--txt2);font-size:13px}
+.foot b{color:var(--txt)}
+
+/* reveal */
+.rv{opacity:0;filter:blur(12px);transform:translateY(18px);transition:opacity 1s var(--ease),filter 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;filter:none;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1;filter:none;transform:none;transition:none}
+  .rot span{transition:none}.chev{animation:none}
+  .meter i,.bar i,.side i{transition:none}
+}
+@media print{.nav,.chev{display:none}.rv{opacity:1;filter:none;transform:none}.rail{grid-auto-flow:row;overflow:visible}}
 </style>
-</head><body>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><i></i>ฝึกงาน 2569</a>
+  <nav class="nav-links">
+    <a href="#top3">หัวข้อยอดนิยม</a>
+    <a href="#ranking">ทั้ง 9 หัวข้อ</a>
+    <a href="#where">แหล่งฝึกงาน</a>
+    <a href="#major">สองสาขา</a>
+    <a href="#plan">แผนอบรม</a>
+  </nav>
+  <a class="nav-cta" href="#plan">ดูแผนอบรม</a>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-kicker">คณะเศรษฐศาสตร์ ม.อ. วิทยาเขตหาดใหญ่ · แบบสำรวจ 8–14 ธ.ค. 2569</div>
+  <h1>ก้าวแรกสู่การฝึกงาน</h1>
+  <div class="rot" id="rot" aria-live="off"></div>
+  <div class="hero-pill"><span>นักศึกษา <b data-v="n">—</b> คน บอกเราว่าอยากเตรียมตัวด้วยอะไร</span><a href="#about">ดูผล ↓</a></div>
+  <ul class="tags" id="tags" aria-hidden="true"></ul>
+  <a class="chev" href="#about" aria-label="เลื่อนลง"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-card rv">
+      <div class="about-num"><span data-count="n">0</span><small>คน ตอบแบบสำรวจ</small></div>
+      <div>
+        <div class="about-k">แบบสำรวจนี้คืออะไร</div>
+        <p class="about-p">แบบสำรวจความต้องการอบรมเตรียมความพร้อมก่อน<b>ฝึกงาน</b>ของนักศึกษารหัส 67 เพื่อให้คณะจัดหัวข้ออบรมได้ตรงกับสิ่งที่นักศึกษาอยากพัฒนาจริง ๆ แต่ละคนเลือกได้หลายหัวข้อจากทั้งหมด 9 หัวข้อ</p>
+        <div class="splits">
+          <div class="split"><b data-count="econ">0</b><span>สาขาเศรษฐศาสตร์</span></div>
+          <div class="split"><b data-count="agri">0</b><span>สาขาเศรษฐศาสตร์เกษตรและธุรกิจเกษตร</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="dark">
+  <section class="big-q">
+    <div class="rv"><h2>นักศึกษาอยากเตรียมตัวด้วยอะไรมากที่สุด?</h2><p>เลื่อนลงเพื่อดูคำตอบ</p></div>
+  </section>
+
+  <section class="sec" id="top3" style="padding-top:0">
+    <div class="wrap">
+      <div class="rv"><div class="kick">Top 3</div><h2 class="h2">สามหัวข้อที่มาแรงที่สุด</h2><p class="lead">ทั้งสามหัวข้อมีนักศึกษาเลือก<b>เกินครึ่ง</b> ตัวเลขคือร้อยละของผู้ตอบที่เลือกหัวข้อนั้น</p></div>
+      <div class="pod" id="pod"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="ranking">
+    <div class="wrap">
+      <div class="rv"><div class="kick">All topics</div><h2 class="h2">เรียงทั้ง 9 หัวข้อ</h2><p class="lead">แถบสีฟ้าคือหัวข้อที่มีผู้เลือกเกินครึ่ง เส้นประคือระดับ 50%</p></div>
+      <div class="card rv" id="rank"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="where">
+    <div class="wrap">
+      <div class="rv"><div class="kick">Placement</div><h2 class="h2">อยากไปฝึกงานที่ไหน?</h2><p class="lead">ภาครัฐกับภาคเอกชนมีผู้สนใจใกล้เคียงกัน และรวมกันเป็นส่วนใหญ่ของผู้ตอบ</p></div>
+      <div class="rv" id="orgs"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="by-org">
+    <div class="wrap">
+      <div class="rv"><div class="kick">By placement</div><h2 class="h2">ไปฝึกงานต่างที่ ต้องการต่างกัน</h2><p class="lead">3 หัวข้อแรกของแต่ละกลุ่ม กลุ่มที่สนใจ<b>ภาคเอกชน</b>เน้นทักษะดิจิทัลชัดเจน ส่วนกลุ่มที่สนใจ<b>ธนาคาร</b>เน้นการรับมือแรงกดดันและบุคลิกภาพ</p></div>
+      <div class="tri" id="tri"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="major">
+    <div class="wrap">
+      <div class="rv"><div class="kick">By major</div><h2 class="h2">สองสาขาเน้นต่างกันอย่างไร?</h2><p class="lead">สาขา<b>เศรษฐศาสตร์</b>เน้นทักษะดิจิทัลและการสัมภาษณ์งาน สาขา<b>เศรษฐศาสตร์เกษตรฯ</b>เน้นการเข้ากับองค์กร ป้ายสีส้มคือหัวข้อที่ต่างกันตั้งแต่ 10 จุดขึ้นไป</p></div>
+      <div class="card rv">
+        <div class="bf-leg"><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c-econ);margin-right:6px"></i>◀ เศรษฐศาสตร์</span><span>เศรษฐศาสตร์เกษตรฯ ▶<i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c-agri);margin-left:6px"></i></span></div>
+        <div id="bf"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="pairs">
+    <div class="wrap">
+      <div class="rv"><div class="kick">Bundles</div><h2 class="h2">หัวข้อที่ถูกเลือกคู่กันบ่อย</h2><p class="lead">จำนวนนักศึกษาที่เลือกทั้งสองหัวข้อพร้อมกัน ใช้จับคู่เป็นชุดอบรมเดียวกันได้</p></div>
+      <div class="pairs" id="pairsBox"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="plan">
+    <div class="wrap">
+      <div class="rv"><div class="kick">Roadmap</div><h2 class="h2">แผนการอบรมที่แนะนำ</h2><p class="lead">เรียงตามความต้องการของนักศึกษา จากหัวข้อหลักไปจนถึงกิจกรรมเสริม</p><p class="rail-hint">เลื่อนการ์ดไปทางขวาเพื่อดูต่อ →</p></div>
+      <div class="rail rv">
+        <article class="step"><div class="step-n">STEP 01</div><div class="step-ic">💻</div><span class="step-tag">หัวข้อหลัก</span><h3>Workshop ทักษะดิจิทัล: Excel และ AI</h3><p>นักศึกษา <b data-p="overall.digital">—</b> ต้องการหัวข้อนี้ และสูงถึง <b data-p="priv.digital">—</b> ในกลุ่มที่สนใจภาคเอกชน ควรจัดแบบลงมือทำ และแบ่งกลุ่มตามพื้นฐานของผู้เรียน</p></article>
+        <article class="step"><div class="step-n">STEP 02</div><div class="step-ic">🗣️</div><span class="step-tag">ชุดหลัก</span><h3>การสื่อสาร บุคลิกภาพ และการสัมภาษณ์งาน</h3><p>มีผู้ต้องการการสื่อสาร <b data-p="overall.comm">—</b> ควรรวมกับบุคลิกภาพและมารยาท และจำลองการสัมภาษณ์งาน ซึ่งสาขาเศรษฐศาสตร์ต้องการ <b data-p="econ.interview">—</b></p></article>
+        <article class="step"><div class="step-n">STEP 03</div><div class="step-ic">🧘</div><span class="step-tag">หัวข้อเฉพาะ</span><h3>รับมือความเครียดและคำวิจารณ์</h3><p>มีผู้ต้องการ <b data-p="overall.stress">—</b> และสูงถึง <b data-p="bank.stress">—</b> ในกลุ่มที่สนใจธนาคาร ควรเชิญศิษย์เก่าหรือพี่เลี้ยงจากสถานประกอบการมาเล่าประสบการณ์จริง</p></article>
+        <article class="step"><div class="step-n">STEP 04</div><div class="step-ic">🤝</div><span class="step-tag">ช่วงเสริม</span><h3>วัฒนธรรมองค์กร Teamwork และการบริหารเวลา</h3><p>สาขาเศรษฐศาสตร์เกษตรฯ ต้องการเรื่องวัฒนธรรมองค์กร <b data-p="agri.culture">—</b> และ Teamwork <b data-p="agri.teamwork">—</b> ซึ่งสูงกว่าอีกสาขาอย่างชัดเจน</p></article>
+        <article class="step"><div class="step-n">STEP 05</div><div class="step-ic">🌱</div><span class="step-tag">สอดแทรก</span><h3>จิตปัญญาศึกษา</h3><p>มีผู้สนใจ <b data-p="overall.mindful">—</b> จึงควรสอดแทรกไว้ในหัวข้อรับมือความเครียด มากกว่าจะจัดเป็นช่วงแยก</p></article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap"><b>วิธีคำนวณ</b> · ร้อยละในแต่ละกลุ่มคิดจากจำนวนผู้ตอบในกลุ่มนั้น นักศึกษาเลือกได้หลายหัวข้อ ผลรวมร้อยละจึงเกิน 100% ถ้าส่งแบบสำรวจซ้ำจะนับเฉพาะคำตอบล่าสุด · ข้อมูล ณ วันที่ 14 ธันวาคม 2569 · คณะเศรษฐศาสตร์ มหาวิทยาลัยสงขลานครินทร์</div>
+  </footer>
+</main>
+
 <script>
-(function(){
-const ROWS=[{"resp": "R001", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "2", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R002", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "1", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R003", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R004", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R005", "date": "2026-12-08", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R006", "date": "2026-12-08", "major": "econ", "org": "bank", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R007", "date": "2026-12-08", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R008", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "6", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R009", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "2", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "1"}, {"resp": "R010", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R011", "date": "2026-12-08", "major": "econ", "org": "priv", "n_choices": "2", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R012", "date": "2026-12-08", "major": "agri", "org": "bank", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R013", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "3", "digital": "1", "comm": "0", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R014", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R015", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R016", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "0", "comm": "0", "stress": "0", "etiquette": "1", "culture": "1", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R017", "date": "2026-12-08", "major": "econ", "org": "priv", "n_choices": "3", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R018", "date": "2026-12-08", "major": "agri", "org": "bank", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R019", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "0", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R020", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "1", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R021", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R022", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "1", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R023", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R024", "date": "2026-12-08", "major": "econ", "org": "bank", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R025", "date": "2026-12-08", "major": "econ", "org": "bank", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R026", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "6", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R027", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R028", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R029", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R030", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "3", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R031", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R032", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R033", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R034", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R035", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R036", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R037", "date": "2026-12-09", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R038", "date": "2026-12-09", "major": "econ", "org": "priv", "n_choices": "4", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R039", "date": "2026-12-09", "major": "econ", "org": "gov", "n_choices": "5", "digital": "1", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R040", "date": "2026-12-09", "major": "agri", "org": "gov", "n_choices": "3", "digital": "0", "comm": "1", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R041", "date": "2026-12-09", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "1", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R042", "date": "2026-12-09", "major": "econ", "org": "gov", "n_choices": "3", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R043", "date": "2026-12-09", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R044", "date": "2026-12-09", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R045", "date": "2026-12-09", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R046", "date": "2026-12-09", "major": "agri", "org": "bank", "n_choices": "3", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R047", "date": "2026-12-09", "major": "agri", "org": "fdn", "n_choices": "2", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R048", "date": "2026-12-10", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R049", "date": "2026-12-11", "major": "agri", "org": "bank", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R050", "date": "2026-12-11", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "1", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R051", "date": "2026-12-13", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R052", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "9", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R053", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "0", "stress": "0", "etiquette": "1", "culture": "1", "interview": "0", "time": "0", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R054", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R055", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R056", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "3", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R057", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R058", "date": "2026-12-14", "major": "agri", "org": "bank", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R059", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "9", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R060", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "1", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R061", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "0", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R062", "date": "2026-12-14", "major": "agri", "org": "bank", "n_choices": "6", "digital": "1", "comm": "0", "stress": "1", "etiquette": "1", "culture": "1", "interview": "0", "time": "0", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R063", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "3", "digital": "0", "comm": "0", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R064", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R065", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R066", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "2", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R067", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "9", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R068", "date": "2026-12-14", "major": "econ", "org": "bank", "n_choices": "9", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R069", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R070", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R071", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R072", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "2", "digital": "0", "comm": "0", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R073", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R074", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "1", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R075", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R076", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "1", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R077", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "9", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R078", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R079", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "4", "digital": "0", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R080", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R081", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R082", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "1", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R083", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R084", "date": "2026-12-14", "major": "agri", "org": "bank", "n_choices": "7", "digital": "1", "comm": "1", "stress": "0", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R085", "date": "2026-12-14", "major": "agri", "org": "bank", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R086", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R087", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R088", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "2", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R089", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "3", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R090", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "2", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R091", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R092", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R093", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R094", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "9", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R095", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "3", "digital": "1", "comm": "0", "stress": "0", "etiquette": "1", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R096", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "2", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R097", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R098", "date": "2026-12-14", "major": "econ", "org": "bank", "n_choices": "4", "digital": "0", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "1", "opt10": "0"}];
-const store={responses:{status:'ok',data:ROWS}};const calcs={};const draws={};
-window.d3={max:(a,f)=>a.reduce((m,x)=>{const v=f?f(x):x;return v>m?v:m;},-Infinity)};
-function run(name){document.querySelectorAll('[data-draw="'+name+'"]').forEach(el=>{try{draws[name](el)}catch(e){console.error(e)}});}
-window.dash={colors:['#4f8ff7','#f08a4b','#3cc08f','#b07cd8'],
- calc(id,o){calcs[id]=o;},
- data(id){if(store[id])return store[id];const c=calcs[id];if(!c)return{status:'missing',data:[]};store[id]={status:'ok',data:c.fn(...c.inputs.map(i=>window.dash.data(i).data))};return store[id];},
- draw(name,fn){if(fn){draws[name]=fn;}else if(draws[name])run(name);},
- _runAll(){Object.keys(draws).forEach(run);}};
-let w=window.innerWidth,t;window.addEventListener('resize',()=>{if(Math.abs(window.innerWidth-w)<20)return;w=window.innerWidth;clearTimeout(t);t=setTimeout(()=>window.dash._runAll(),150);});
-})();
-</script>
-
-
-<div class="sv" id="survey">
-  <header class="sv-hero" id="hero" data-embeddable>
-    <span class="sv-eyebrow">คณะเศรษฐศาสตร์ ม.อ. วิทยาเขตหาดใหญ่ · สำรวจ 8–14 ธ.ค. 2569</span>
-    <h1 class="sv-title">นักศึกษาอยากเตรียมตัวก่อนฝึกงานด้วยอะไร?</h1>
-    <p class="sv-lede" data-read lang="th">หัวข้อที่นักศึกษาต้องการมากที่สุดคือ <b data-draw="v" data-source="overall" data-field="label" data-row="0" data-fmt="text">—</b> (<b data-draw="v" data-source="overall" data-field="pct" data-row="0" data-fmt="pct">—</b>) ตามด้วย <b data-draw="v" data-source="overall" data-field="label" data-row="1" data-fmt="text">—</b> และ <b data-draw="v" data-source="overall" data-field="label" data-row="2" data-fmt="text">—</b> ทั้งสามหัวข้อมีนักศึกษาเลือกเกินครึ่ง</p>
-    <div class="sv-stats">
-      <div class="sv-stat" id="stat-resp"><span class="sv-stat-n dash-skeleton" data-draw="v" data-source="summary" data-field="respondents" data-row="0" data-fmt="int">—</span><span class="sv-stat-l">ผู้ตอบ (นักศึกษารหัส 67)</span></div>
-      <div class="sv-stat" id="stat-econ"><span class="sv-stat-n dash-skeleton" data-draw="v" data-source="summary" data-field="econ" data-row="0" data-fmt="int">—</span><span class="sv-stat-l">สาขาเศรษฐศาสตร์</span></div>
-      <div class="sv-stat" id="stat-agri"><span class="sv-stat-n dash-skeleton" data-draw="v" data-source="summary" data-field="agri" data-row="0" data-fmt="int">—</span><span class="sv-stat-l">สาขาเศรษฐศาสตร์เกษตรฯ</span></div>
-    </div>
-  </header>
-
-  <section class="sv-sec" id="top3" data-embeddable>
-    <div class="sv-kicker">3 อันดับแรก</div>
-    <h2 class="sv-h2">หัวข้อที่นักศึกษาอยากได้มากที่สุด</h2>
-    <p class="sv-ans">ตัวเลขคือร้อยละของนักศึกษาที่เลือกหัวข้อนั้น (เลือกได้หลายหัวข้อ)</p>
-    <div class="sv-podium dash-skeleton" data-draw="podium" data-source="overall" role="img" aria-label="สามหัวข้ออบรมที่นักศึกษาเลือกมากที่สุด พร้อมร้อยละ"></div>
-  </section>
-
-  <section class="sv-sec" id="ranking">
-    <div class="sv-kicker">ภาพรวมทั้ง 9 หัวข้อ</div>
-    <h2 class="sv-h2">เรียงจากมากไปน้อย</h2>
-    <p class="sv-ans">หัวข้อที่มีผู้เลือกเกินครึ่งแสดงด้วยสีเข้ม เส้นประคือระดับ 50%</p>
-    <div class="sv-card" id="ranking-card" data-embeddable>
-      <div class="sv-chart dash-skeleton" data-draw="rank" data-source="overall" role="img" aria-label="แผนภูมิแท่งร้อยละของนักศึกษาที่เลือกแต่ละหัวข้ออบรม เรียงจากมากไปน้อย"></div>
-    </div>
-  </section>
-
-  <section class="sv-sec" id="where">
-    <div class="sv-kicker">แหล่งฝึกงานที่สนใจ</div>
-    <h2 class="sv-h2">อยากไปฝึกงานที่ไหน?</h2>
-    <p class="sv-ans">ภาครัฐกับภาคเอกชนมีผู้สนใจใกล้เคียงกัน และรวมกันเป็นส่วนใหญ่ของผู้ตอบ</p>
-    <div class="sv-card" id="where-card" data-embeddable>
-      <div class="sv-chart dash-skeleton" data-draw="orgs" data-source="orgs" role="img" aria-label="สัดส่วนนักศึกษาตามหน่วยงานที่สนใจฝึกงาน พร้อมจำนวนแยกตามสาขา"></div>
-    </div>
-  </section>
-
-  <section class="sv-sec" id="by-org">
-    <div class="sv-kicker">แยกตามแหล่งฝึกงาน</div>
-    <h2 class="sv-h2">ไปฝึกงานต่างที่ ต้องการต่างกัน</h2>
-    <p class="sv-ans">3 หัวข้อแรกของแต่ละกลุ่ม กลุ่มที่สนใจ<b>ภาคเอกชน</b>เน้นทักษะดิจิทัลชัดเจน ส่วนกลุ่มที่สนใจ<b>ธนาคาร</b>เน้นการรับมือแรงกดดันและบุคลิกภาพ</p>
-    <div class="sv-tri dash-skeleton" data-draw="tri" data-source="byGroup orgs" role="img" aria-label="สามหัวข้อที่ต้องการมากที่สุดในกลุ่มที่สนใจภาครัฐ ภาคเอกชน และธนาคาร"></div>
-  </section>
-
-  <section class="sv-sec" id="by-major">
-    <div class="sv-kicker">แยกตามสาขาวิชา</div>
-    <h2 class="sv-h2">สองสาขาเน้นต่างกันอย่างไร?</h2>
-    <p class="sv-ans">สาขา<b>เศรษฐศาสตร์</b>เน้นทักษะดิจิทัลและการสัมภาษณ์งาน ส่วนสาขา<b>เศรษฐศาสตร์เกษตรฯ</b>เน้นการเข้ากับองค์กร เช่น วัฒนธรรมองค์กร Teamwork และบุคลิกภาพ ป้ายสีส้มคือหัวข้อที่ต่างกันตั้งแต่ 10 จุดขึ้นไป</p>
-    <div class="sv-card" id="major-card" data-embeddable>
-      <div class="sv-legend"><span><i class="sv-dot" style="background:var(--sv-c0)"></i>◀ เศรษฐศาสตร์</span><span>เศรษฐศาสตร์เกษตรและธุรกิจเกษตร ▶<i class="sv-dot" style="background:var(--sv-c1)"></i></span></div>
-      <div class="sv-chart dash-skeleton" data-draw="bf" data-source="byGroup" role="img" aria-label="แผนภูมิเทียบร้อยละผู้เลือกแต่ละหัวข้อระหว่างสาขาเศรษฐศาสตร์ (ซ้าย) และสาขาเศรษฐศาสตร์เกษตรและธุรกิจเกษตร (ขวา)"></div>
-    </div>
-  </section>
-
-  <section class="sv-sec" id="pairs" data-embeddable>
-    <div class="sv-kicker">จัดเป็นชุดอบรม</div>
-    <h2 class="sv-h2">หัวข้อที่นักศึกษาเลือกคู่กันบ่อย</h2>
-    <p class="sv-ans">จำนวนนักศึกษาที่เลือกทั้งสองหัวข้อพร้อมกัน ใช้จับคู่หัวข้อเป็นชุดอบรมเดียวกันได้</p>
-    <div class="sv-pairs dash-skeleton" data-draw="pairs" data-source="pairs" role="img" aria-label="คู่หัวข้อที่นักศึกษาเลือกพร้อมกันบ่อยที่สุด 6 คู่"></div>
-  </section>
-
-  <section class="sv-sec" id="plan">
-    <div class="sv-kicker">ข้อเสนอแนะ</div>
-    <h2 class="sv-h2">แผนการอบรมที่แนะนำ</h2>
-    <p class="sv-ans">เรียงตามความต้องการของนักศึกษา จากหัวข้อหลักไปจนถึงกิจกรรมเสริม</p>
-    <div class="sv-plan">
-      <div class="sv-step" id="rec-1"><div class="sv-step-n">💻</div><div><span class="sv-tag">หัวข้อหลัก</span><h3>Workshop ทักษะดิจิทัล: Excel และ AI</h3><p>นักศึกษา <b data-draw="v" data-source="overall" data-field="pct" data-where="key=digital" data-fmt="pct">—</b> ต้องการหัวข้อนี้ และสูงถึง <b data-draw="v" data-source="byGroup" data-field="priv" data-where="key=digital" data-fmt="pct">—</b> ในกลุ่มที่สนใจภาคเอกชน ควรจัดแบบลงมือทำ และแบ่งกลุ่มตามพื้นฐานของผู้เรียน</p></div></div>
-      <div class="sv-step" id="rec-2"><div class="sv-step-n">🗣️</div><div><span class="sv-tag">ชุดหลัก</span><h3>การสื่อสาร บุคลิกภาพ และการสัมภาษณ์งาน</h3><p>มีผู้ต้องการการสื่อสาร <b data-draw="v" data-source="overall" data-field="pct" data-where="key=comm" data-fmt="pct">—</b> ควรรวมกับบุคลิกภาพและมารยาท และจำลองการสัมภาษณ์งาน ซึ่งสาขาเศรษฐศาสตร์ต้องการ <b data-draw="v" data-source="byGroup" data-field="econ" data-where="key=interview" data-fmt="pct">—</b></p></div></div>
-      <div class="sv-step" id="rec-3"><div class="sv-step-n">🧘</div><div><span class="sv-tag">หัวข้อเฉพาะ</span><h3>รับมือความเครียดและคำวิจารณ์</h3><p>มีผู้ต้องการ <b data-draw="v" data-source="overall" data-field="pct" data-where="key=stress" data-fmt="pct">—</b> และสูงถึง <b data-draw="v" data-source="byGroup" data-field="bank" data-where="key=stress" data-fmt="pct">—</b> ในกลุ่มที่สนใจธนาคาร ควรเชิญศิษย์เก่าหรือพี่เลี้ยงจากสถานประกอบการมาเล่าประสบการณ์จริง</p></div></div>
-      <div class="sv-step" id="rec-4"><div class="sv-step-n">🤝</div><div><span class="sv-tag">ช่วงเสริม</span><h3>วัฒนธรรมองค์กร Teamwork และการบริหารเวลา</h3><p>สาขาเศรษฐศาสตร์เกษตรฯ ต้องการเรื่องวัฒนธรรมองค์กร <b data-draw="v" data-source="byGroup" data-field="agri" data-where="key=culture" data-fmt="pct">—</b> และ Teamwork <b data-draw="v" data-source="byGroup" data-field="agri" data-where="key=teamwork" data-fmt="pct">—</b> ซึ่งสูงกว่าอีกสาขาอย่างชัดเจน</p></div></div>
-      <div class="sv-step" id="rec-5"><div class="sv-step-n">🌱</div><div><span class="sv-tag">สอดแทรก</span><h3>จิตปัญญาศึกษา</h3><p>มีผู้สนใจ <b data-draw="v" data-source="overall" data-field="pct" data-where="key=mindful" data-fmt="pct">—</b> จึงควรสอดแทรกไว้ในหัวข้อรับมือความเครียด มากกว่าจะจัดเป็นช่วงแยก</p></div></div>
-    </div>
-  </section>
-
-  <footer class="sv-foot" id="method">ร้อยละในแต่ละกลุ่มคิดจากจำนวนผู้ตอบในกลุ่มนั้น นักศึกษาเลือกได้หลายหัวข้อ ผลรวมร้อยละจึงเกิน 100% ถ้าส่งแบบสำรวจซ้ำจะนับเฉพาะคำตอบล่าสุด · ข้อมูล ณ วันที่ 14 ธันวาคม 2569</footer>
-</div>
-
-<script>
-window.SV_TOPICS = [
-  ['digital','ทักษะดิจิทัลและเครื่องมือ (Excel, AI)'],
-  ['comm','การสื่อสารและการนำเสนอ'],
-  ['stress','การรับมือความเครียด คำวิจารณ์ และสุขภาพจิต'],
-  ['etiquette','บุคลิกภาพและมารยาทในการทำงาน'],
-  ['culture','การปรับตัวและวัฒนธรรมองค์กร'],
-  ['interview','เทคนิคการสัมภาษณ์งาน'],
-  ['time','การบริหารเวลาและจัดลำดับความสำคัญ'],
-  ['teamwork','การทำงานเป็นทีม (Teamwork)'],
-  ['mindful','จิตปัญญาศึกษา รู้จักและเท่าทันตนเอง']
+const ROWS = [{"resp": "R001", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "2", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R002", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "1", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R003", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R004", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R005", "date": "2026-12-08", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R006", "date": "2026-12-08", "major": "econ", "org": "bank", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R007", "date": "2026-12-08", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R008", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "6", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R009", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "2", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "1"}, {"resp": "R010", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R011", "date": "2026-12-08", "major": "econ", "org": "priv", "n_choices": "2", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R012", "date": "2026-12-08", "major": "agri", "org": "bank", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R013", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "3", "digital": "1", "comm": "0", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R014", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R015", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R016", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "0", "comm": "0", "stress": "0", "etiquette": "1", "culture": "1", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R017", "date": "2026-12-08", "major": "econ", "org": "priv", "n_choices": "3", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R018", "date": "2026-12-08", "major": "agri", "org": "bank", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R019", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "0", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R020", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "1", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R021", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R022", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "1", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R023", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R024", "date": "2026-12-08", "major": "econ", "org": "bank", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R025", "date": "2026-12-08", "major": "econ", "org": "bank", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R026", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "6", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R027", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R028", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R029", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R030", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "3", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R031", "date": "2026-12-08", "major": "agri", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R032", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R033", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R034", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R035", "date": "2026-12-08", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R036", "date": "2026-12-08", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R037", "date": "2026-12-09", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R038", "date": "2026-12-09", "major": "econ", "org": "priv", "n_choices": "4", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R039", "date": "2026-12-09", "major": "econ", "org": "gov", "n_choices": "5", "digital": "1", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R040", "date": "2026-12-09", "major": "agri", "org": "gov", "n_choices": "3", "digital": "0", "comm": "1", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R041", "date": "2026-12-09", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "1", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R042", "date": "2026-12-09", "major": "econ", "org": "gov", "n_choices": "3", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R043", "date": "2026-12-09", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R044", "date": "2026-12-09", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R045", "date": "2026-12-09", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R046", "date": "2026-12-09", "major": "agri", "org": "bank", "n_choices": "3", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R047", "date": "2026-12-09", "major": "agri", "org": "fdn", "n_choices": "2", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R048", "date": "2026-12-10", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R049", "date": "2026-12-11", "major": "agri", "org": "bank", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R050", "date": "2026-12-11", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "1", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R051", "date": "2026-12-13", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R052", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "9", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R053", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "0", "stress": "0", "etiquette": "1", "culture": "1", "interview": "0", "time": "0", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R054", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R055", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R056", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "3", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R057", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R058", "date": "2026-12-14", "major": "agri", "org": "bank", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R059", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "9", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R060", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "1", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R061", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "0", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R062", "date": "2026-12-14", "major": "agri", "org": "bank", "n_choices": "6", "digital": "1", "comm": "0", "stress": "1", "etiquette": "1", "culture": "1", "interview": "0", "time": "0", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R063", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "3", "digital": "0", "comm": "0", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R064", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R065", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R066", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "2", "digital": "0", "comm": "1", "stress": "0", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R067", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "9", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R068", "date": "2026-12-14", "major": "econ", "org": "bank", "n_choices": "9", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R069", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R070", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R071", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R072", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "2", "digital": "0", "comm": "0", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R073", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R074", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "1", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R075", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "1", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R076", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "1", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R077", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "9", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R078", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "0", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R079", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "4", "digital": "0", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R080", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R081", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R082", "date": "2026-12-14", "major": "agri", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "1", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R083", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "1", "interview": "0", "time": "1", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R084", "date": "2026-12-14", "major": "agri", "org": "bank", "n_choices": "7", "digital": "1", "comm": "1", "stress": "0", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R085", "date": "2026-12-14", "major": "agri", "org": "bank", "n_choices": "4", "digital": "1", "comm": "0", "stress": "0", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "1", "mindful": "0", "opt10": "0"}, {"resp": "R086", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R087", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R088", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "2", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R089", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "3", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R090", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "2", "digital": "1", "comm": "0", "stress": "0", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R091", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "1", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R092", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R093", "date": "2026-12-14", "major": "econ", "org": "priv", "n_choices": "4", "digital": "1", "comm": "0", "stress": "1", "etiquette": "0", "culture": "0", "interview": "1", "time": "1", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R094", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "9", "digital": "1", "comm": "1", "stress": "1", "etiquette": "1", "culture": "1", "interview": "1", "time": "1", "teamwork": "1", "mindful": "1", "opt10": "0"}, {"resp": "R095", "date": "2026-12-14", "major": "agri", "org": "gov", "n_choices": "3", "digital": "1", "comm": "0", "stress": "0", "etiquette": "1", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R096", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "2", "digital": "1", "comm": "1", "stress": "0", "etiquette": "0", "culture": "0", "interview": "0", "time": "0", "teamwork": "0", "mindful": "0", "opt10": "0"}, {"resp": "R097", "date": "2026-12-14", "major": "econ", "org": "gov", "n_choices": "4", "digital": "0", "comm": "1", "stress": "1", "etiquette": "0", "culture": "1", "interview": "0", "time": "0", "teamwork": "0", "mindful": "1", "opt10": "0"}, {"resp": "R098", "date": "2026-12-14", "major": "econ", "org": "bank", "n_choices": "4", "digital": "0", "comm": "0", "stress": "1", "etiquette": "1", "culture": "0", "interview": "0", "time": "1", "teamwork": "0", "mindful": "1", "opt10": "0"}];
+const T = [
+  ['digital','ทักษะดิจิทัลและเครื่องมือ (Excel, AI)','ดิจิทัล/Excel/AI','💻','Excel & AI'],
+  ['comm','การสื่อสารและการนำเสนอ','สื่อสาร/นำเสนอ','🗣️','การสื่อสารและการนำเสนอ'],
+  ['stress','การรับมือความเครียด คำวิจารณ์ และสุขภาพจิต','รับมือความเครียด','🧘','การรับมือความเครียด'],
+  ['etiquette','บุคลิกภาพและมารยาทในการทำงาน','บุคลิกภาพ/มารยาท','👔','บุคลิกภาพและมารยาท'],
+  ['culture','การปรับตัวและวัฒนธรรมองค์กร','วัฒนธรรมองค์กร','🏢','วัฒนธรรมองค์กร'],
+  ['interview','เทคนิคการสัมภาษณ์งาน','สัมภาษณ์งาน','🎤','เทคนิคสัมภาษณ์งาน'],
+  ['time','การบริหารเวลาและจัดลำดับความสำคัญ','บริหารเวลา','⏰','การบริหารเวลา'],
+  ['teamwork','การทำงานเป็นทีม (Teamwork)','Teamwork','🤝','Teamwork'],
+  ['mindful','จิตปัญญาศึกษา รู้จักและเท่าทันตนเอง','จิตปัญญาศึกษา','🌱','รู้จักและเท่าทันตนเอง']
 ];
-window.SV_ICON = {digital:'💻',comm:'🗣️',stress:'🧘',etiquette:'👔',culture:'🏢',interview:'🎤',time:'⏰',teamwork:'🤝',mindful:'🌱'};
-window.SV_SHORT = {digital:'ดิจิทัล/Excel/AI',comm:'สื่อสาร/นำเสนอ',stress:'รับมือความเครียด',etiquette:'บุคลิกภาพ/มารยาท',culture:'วัฒนธรรมองค์กร',interview:'สัมภาษณ์งาน',time:'บริหารเวลา',teamwork:'Teamwork',mindful:'จิตปัญญาศึกษา'};
-window.SV_ORG = {gov:'ภาครัฐ',priv:'ภาคเอกชน',bank:'ธนาคาร',fdn:'มูลนิธิ'};
-window.svPct = (a, b) => b ? Math.round(a / b * 1000) / 10 : 0;
-window.svFmt = (v, f) => {
-  if (v == null || v === '') return '—';
-  if (f === 'pct') return (+v).toFixed(1) + '%';
-  if (f === 'int') return String(Math.round(+v));
-  return String(v);
-};
-window.svTip = (host) => {
-  const t = document.createElement('div');
-  t.className = 'sv-tip'; t.hidden = true; host.appendChild(t);
-  return {
-    show(ev, lines) {
-      t.replaceChildren(...lines.map((l, i) => { const e = document.createElement(i ? 'div' : 'b'); e.textContent = l; return e; }));
-      t.hidden = false;
-      const hb = host.getBoundingClientRect();
-      let x = ev.clientX - hb.left + 14, y = ev.clientY - hb.top + 14;
-      if (x + t.offsetWidth > hb.width) x = Math.max(0, ev.clientX - hb.left - t.offsetWidth - 14);
-      t.style.left = x + 'px'; t.style.top = y + 'px';
-    },
-    hide() { t.hidden = true; }
-  };
-};
-window.svAnim = {};
-window.svFirst = (el, name) => { if (!window.svAnim[name]) { el.classList.add('sv-anim'); window.svAnim[name] = 1; } else el.classList.remove('sv-anim'); };
-window.svState = (el, ids) => {
-  const st = ids.map((id) => dash.data(id).status);
-  if (st.includes('loading')) return 'loading';
-  el.classList.remove('dash-skeleton');
-  if (st.includes('error')) { const p = document.createElement('p'); p.className = 'sv-err'; p.textContent = 'โหลดข้อมูลส่วนนี้ไม่สำเร็จ'; el.replaceChildren(p); return 'error'; }
-  if (st.some((s) => s !== 'ok')) { el.replaceChildren('—'); return 'wait'; }
-  return 'ok';
-};
-window.svEl = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const ORG = {gov:'ภาครัฐ',priv:'ภาคเอกชน',bank:'ธนาคาร',fdn:'มูลนิธิ'};
+const ORGC = {gov:'var(--c-econ)',priv:'var(--c-agri)',bank:'var(--c3)',fdn:'var(--c4)'};
+const pct = (a,b) => b ? Math.round(a/b*1000)/10 : 0;
+const f1 = (v) => v.toFixed(1) + '%';
+const has = (r,k) => +r[k] === 1;
+const N = ROWS.length;
+const sub = (f) => ROWS.filter(f);
+const groups = {econ:sub(r=>r.major==='econ'),agri:sub(r=>r.major==='agri'),gov:sub(r=>r.org==='gov'),priv:sub(r=>r.org==='priv'),bank:sub(r=>r.org==='bank')};
+const topics = T.map(([key,label,short,icon,rot]) => {
+  const count = ROWS.filter(r=>has(r,key)).length;
+  const o = {key,label,short,icon,rot,count,pct:pct(count,N)};
+  for (const g in groups) o[g] = pct(groups[g].filter(r=>has(r,key)).length, groups[g].length);
+  o.gap = Math.round((o.econ-o.agri)*10)/10;
+  return o;
+}).sort((a,b)=>b.count-a.count);
+const byKey = Object.fromEntries(topics.map(t=>[t.key,t]));
+const orgs = ['gov','priv','bank','fdn'].map(o=>{const g=sub(r=>r.org===o);return {org:o,total:g.length,econ:g.filter(r=>r.major==='econ').length,agri:g.filter(r=>r.major==='agri').length,pct:pct(g.length,N)};}).sort((a,b)=>b.total-a.total);
+const pairs=[];for(let i=0;i<T.length;i++)for(let j=i+1;j<T.length;j++){const a=T[i][0],b=T[j][0];const c=ROWS.filter(r=>has(r,a)&&has(r,b)).length;pairs.push({a,b,count:c,pct:pct(c,N)});}
+pairs.sort((x,y)=>y.count-x.count);
+const totals = {n:N,econ:groups.econ.length,agri:groups.agri.length};
+const el = (tag,cls,text) => {const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;};
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-const T = window.SV_TOPICS, pct = window.svPct;
+// simple values
+document.querySelectorAll('[data-v]').forEach(e=>e.textContent=totals[e.dataset.v]);
+document.querySelectorAll('[data-p]').forEach(e=>{const [g,k]=e.dataset.p.split('.');const t=byKey[k];e.textContent=t?f1(g==='overall'?t.pct:t[g]):'—';});
 
-dash.calc('overall', {
-  inputs: ['responses'],
-  title: 'ร้อยละผู้เลือกแต่ละหัวข้อ (ภาพรวม)',
-  description: 'จำนวนและร้อยละของนักศึกษาที่เลือกแต่ละหัวข้อ เรียงจากมากไปน้อย',
-  fn: (responses) => T.map(([key, label]) => {
-    const count = responses.filter((r) => +r[key] === 1).length;
-    return { key, label, count, pct: pct(count, responses.length), n: responses.length };
-  }).sort((a, b) => b.count - a.count).map((r, i) => ({ rank: i + 1, ...r }))
-});
-
-dash.calc('summary', {
-  inputs: ['responses'],
-  title: 'ภาพรวมผู้ตอบ',
-  description: 'จำนวนผู้ตอบทั้งหมดและแยกตามสาขา',
-  fn: (responses) => [{
-    respondents: responses.length,
-    econ: responses.filter((r) => r.major === 'econ').length,
-    agri: responses.filter((r) => r.major === 'agri').length
-  }]
-});
-
-dash.calc('orgs', {
-  inputs: ['responses'],
-  title: 'หน่วยงานที่สนใจฝึกงาน',
-  description: 'จำนวนนักศึกษาตามหน่วยงานที่สนใจ แยกตามสาขา และร้อยละของผู้ตอบทั้งหมด',
-  fn: (responses) => ['gov', 'priv', 'bank', 'fdn'].map((org) => {
-    const g = responses.filter((r) => r.org === org);
-    return { org, econ: g.filter((r) => r.major === 'econ').length, agri: g.filter((r) => r.major === 'agri').length, total: g.length, pct: pct(g.length, responses.length) };
-  }).sort((a, b) => b.total - a.total)
-});
-
-dash.calc('byGroup', {
-  inputs: ['responses'],
-  title: 'ร้อยละผู้เลือกแต่ละหัวข้อ แยกตามกลุ่ม',
-  description: 'ร้อยละภายในแต่ละสาขา (econ, agri) และแต่ละหน่วยงานที่สนใจ (gov, priv, bank)',
-  fn: (responses) => {
-    const grp = { econ: (r) => r.major === 'econ', agri: (r) => r.major === 'agri', gov: (r) => r.org === 'gov', priv: (r) => r.org === 'priv', bank: (r) => r.org === 'bank' };
-    return T.map(([key, label]) => {
-      const row = { key, label, total: responses.filter((r) => +r[key] === 1).length };
-      for (const [g, f] of Object.entries(grp)) {
-        const sub = responses.filter(f);
-        row[g] = pct(sub.filter((r) => +r[key] === 1).length, sub.length);
-      }
-      row.gap = Math.round((row.econ - row.agri) * 10) / 10;
-      return row;
-    }).sort((a, b) => b.total - a.total);
-  }
-});
-
-dash.calc('pairs', {
-  inputs: ['responses'],
-  title: 'คู่หัวข้อที่ถูกเลือกพร้อมกัน',
-  description: 'จำนวนนักศึกษาที่เลือกทั้งสองหัวข้อ 6 คู่แรก',
-  fn: (responses) => {
-    const out = [];
-    for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) {
-      const a = T[i][0], b = T[j][0];
-      const count = responses.filter((r) => +r[a] === 1 && +r[b] === 1).length;
-      out.push({ pair: a + '+' + b, a, b, count, pct: pct(count, responses.length) });
-    }
-    return out.sort((x, y) => y.count - x.count).slice(0, 6);
-  }
-});
-</script>
-
-<script>
-dash.draw('v', (el) => {
-  const d = dash.data(el.dataset.source), field = el.dataset.field;
-  if (d.status === 'loading') { el.textContent = '—'; return; }
-  el.classList.remove('dash-skeleton');
-  if (d.status !== 'ok' || !Array.isArray(d.data)) { el.textContent = '—'; return; }
-  let row;
-  if (el.dataset.where) {
-    const [k, v] = el.dataset.where.split('=').map(decodeURIComponent);
-    row = d.data.find((r) => String(r[k]) === v);
-  } else row = d.data[+(el.dataset.row || 0)];
-  el.textContent = row ? window.svFmt(row[field], el.dataset.fmt) : '—';
-});
+// hero rotator + tags
+const rot=document.getElementById('rot');
+const top3=topics.slice(0,3);
+top3.forEach((t,i)=>{const s=el('span',i?'':'on','เริ่มจาก '+t.rot);rot.appendChild(s);});
+const tags=document.getElementById('tags');
+topics.forEach(t=>tags.appendChild(el('li',null,t.short)));
+let ri=0;
+const tick=()=>{const sp=rot.children;sp[ri].classList.remove('on');ri=(ri+1)%sp.length;sp[ri].classList.add('on');[...tags.children].forEach((li,i)=>li.classList.toggle('on',i===ri));};
+tags.children[0].classList.add('on');
+if(!reduce) setInterval(tick,2600);
 
 // podium
-dash.draw('podium', (el) => {
-  if (window.svState(el, ['overall']) !== 'ok') return;
-  const E = window.svEl, rows = dash.data('overall').data.slice(0, 3);
-  el.replaceChildren(); window.svFirst(el, 'podium');
-  const medals = ['อันดับ 1', 'อันดับ 2', 'อันดับ 3'];
-  rows.forEach((r, i) => {
-    const c = E('div', 'sv-pod sv-pod-' + (i + 1)); c.style.animationDelay = (i * 90) + 'ms';
-    const top = E('div', 'sv-pod-top'); top.append(E('span', 'sv-medal', medals[i]), E('span', 'sv-ico', window.SV_ICON[r.key] || ''));
-    const m = E('div', 'sv-meter'); const f = E('i'); f.style.width = r.pct + '%'; f.style.animationDelay = (150 + i * 90) + 'ms'; m.appendChild(f);
-    c.append(top, E('div', 'sv-pod-l', r.label), E('div', 'sv-pod-n', r.pct.toFixed(1) + '%'), m, E('div', 'sv-pod-s', `${r.count} จาก ${r.n} คน`));
-    el.appendChild(c);
-  });
+const pod=document.getElementById('pod');
+top3.forEach((t,i)=>{
+  const c=el('div','pc rv');c.style.transitionDelay=(i*120)+'ms';
+  const top=el('div','pc-top');top.append(el('span','pc-rank','อันดับ '+(i+1)),el('span','pc-ico',t.icon));
+  const n=el('div','pc-n');const num=el('span',null,'0');num.dataset.to=t.pct;num.dataset.dec='1';n.append(num,el('small',null,'%'));
+  const m=el('div','meter');const mi=el('i');mi.dataset.w=t.pct;m.appendChild(mi);
+  c.append(top,el('div','pc-l',t.label),n,m,el('div','pc-s',`${t.count} จาก ${N} คน`));
+  pod.appendChild(c);
 });
 
 // ranking
-dash.draw('rank', (el) => {
-  if (window.svState(el, ['overall']) !== 'ok') return;
-  const E = window.svEl, rows = dash.data('overall').data;
-  el.replaceChildren(); window.svFirst(el, 'rank');
-  const tip = window.svTip(el);
-  rows.forEach((r, i) => {
-    const row = E('div', 'sv-rk');
-    const h = E('div', 'sv-rk-h');
-    const lab = E('span', null, `${r.rank}. ${r.label}`);
-    const v = E('span', 'sv-rk-v'); v.append(E('b', null, r.pct.toFixed(1) + '%'), E('small', null, `${r.count} คน`));
-    h.append(lab, v);
-    const bar = E('div', 'sv-bar'); bar.style.position = 'relative';
-    const f = E('i'); f.style.width = r.pct + '%'; f.style.animationDelay = (i * 50) + 'ms';
-    f.style.background = r.pct >= 50 ? dash.colors[0] : 'var(--cds-chart-muted)';
-    const ref = E('span'); ref.style.cssText = 'position:absolute;left:50%;top:-3px;bottom:-3px;border-left:1px dashed var(--cds-chart-reference)';
-    bar.append(f, ref);
-    const right = E('div'); right.append(h, bar);
-    row.append(E('div', 'sv-rk-i', window.SV_ICON[r.key] || ''), right);
-    row.addEventListener('pointermove', (ev) => tip.show(ev, [r.label, `${r.count} จาก ${r.n} คน (${r.pct.toFixed(1)}%)`]));
-    row.addEventListener('pointerleave', () => tip.hide());
-    el.appendChild(row);
-  });
+const rk=document.getElementById('rank');
+topics.forEach((t,i)=>{
+  const r=el('div','rk');
+  const h=el('div','rk-h');const v=el('span','rk-v');v.append(el('b',null,f1(t.pct)),el('small',null,t.count+' คน'));
+  h.append(el('span',null,(i+1)+'. '+t.label),v);
+  const b=el('div','bar');const bi=el('i');bi.dataset.w=t.pct;bi.style.background=t.pct>=50?'var(--aqua)':'rgba(255,255,255,.22)';bi.style.transitionDelay=(i*60)+'ms';b.append(bi,el('span','half'));
+  const right=el('div');right.append(h,b);
+  r.append(el('div','rk-i',t.icon),right);rk.appendChild(r);
 });
 
 // orgs
-dash.draw('orgs', (el) => {
-  if (window.svState(el, ['orgs']) !== 'ok') return;
-  const E = window.svEl, rows = dash.data('orgs').data;
-  el.replaceChildren(); window.svFirst(el, 'orgs');
-  const tip = window.svTip(el);
-  const seg = E('div', 'sv-seg');
-  const tiles = E('div', 'sv-orgs');
-  rows.forEach((r, i) => {
-    const col = dash.colors[i % dash.colors.length];
-    const s = E('div', null, r.pct >= 8 ? Math.round(r.pct) + '%' : '');
-    s.style.flex = r.total; s.style.background = col;
-    s.addEventListener('pointermove', (ev) => tip.show(ev, [window.SV_ORG[r.org], `${r.total} คน (${r.pct.toFixed(1)}%)`]));
-    s.addEventListener('pointerleave', () => tip.hide());
-    seg.appendChild(s);
-    const t = E('div', 'sv-org');
-    const h = E('div', 'sv-org-h'); const dot = E('i', 'sv-dot'); dot.style.background = col; h.append(dot, E('span', null, window.SV_ORG[r.org]));
-    const n = E('div', 'sv-org-n', String(r.total)); n.appendChild(E('small', null, `คน · ${r.pct.toFixed(1)}%`));
-    t.append(h, n, E('div', 'sv-org-s', `เศรษฐศาสตร์ ${r.econ} · ศ.เกษตรฯ ${r.agri}`));
-    tiles.appendChild(t);
+const ob=document.getElementById('orgs');
+const seg=el('div','seg');const grid=el('div','orgs');
+orgs.forEach(o=>{
+  const s=el('div',null,o.pct>=8?Math.round(o.pct)+'%':'');s.style.flex=o.total;s.style.background=ORGC[o.org];s.title=`${ORG[o.org]} ${o.total} คน`;seg.appendChild(s);
+  const c=el('div','org');const h=el('div','org-h');const d=el('i');d.style.background=ORGC[o.org];h.append(d,el('span',null,ORG[o.org]));
+  const n=el('div','org-n');const num=el('span',null,'0');num.dataset.to=o.total;n.append(num,el('small',null,'คน · '+f1(o.pct)));
+  c.append(h,n,el('div','org-s',`เศรษฐศาสตร์ ${o.econ} · ศ.เกษตรฯ ${o.agri}`));grid.appendChild(c);
+});
+ob.append(seg,grid);
+
+// tri
+const tri=document.getElementById('tri');
+['gov','priv','bank'].forEach((g,gi)=>{
+  const c=el('div','tc rv');c.style.setProperty('--acc',ORGC[g]);c.style.transitionDelay=(gi*120)+'ms';
+  const h=el('div','tc-h');h.append(el('b',null,ORG[g]),el('span',null,groups[g].length+' คน'));c.appendChild(h);
+  topics.slice().sort((a,b)=>b[g]-a[g]).slice(0,3).forEach((t,i)=>{
+    const r=el('div','tc-r');const tt=el('div','tc-t');tt.append(el('span',null,t.icon+' '+t.short),el('b',null,f1(t[g])));
+    const b=el('div','bar');const bi=el('i');bi.dataset.w=t[g];bi.style.background=ORGC[g];bi.style.transitionDelay=(gi*120+i*80)+'ms';b.appendChild(bi);
+    r.append(tt,b);c.appendChild(r);
   });
-  el.prepend(seg, tiles);
+  if(groups[g].length<20)c.appendChild(el('div','tc-note','กลุ่มนี้มีผู้ตอบน้อย ควรอ่านเป็นแนวโน้ม'));
+  tri.appendChild(c);
 });
 
-// top3 per org
-dash.draw('tri', (el) => {
-  if (window.svState(el, ['byGroup', 'orgs']) !== 'ok') return;
-  const E = window.svEl, rows = dash.data('byGroup').data;
-  const orgN = Object.fromEntries(dash.data('orgs').data.map((o) => [o.org, o.total]));
-  el.replaceChildren(); window.svFirst(el, 'tri');
-  ['gov', 'priv', 'bank'].forEach((g, gi) => {
-    const c = E('div', 'sv-tri-c'); c.style.setProperty('--sv-accent', dash.colors[gi]); c.style.animationDelay = (gi * 90) + 'ms';
-    const h = E('div', 'sv-tri-h'); h.append(E('b', null, window.SV_ORG[g]), E('span', null, `${orgN[g] || 0} คน`));
-    c.appendChild(h);
-    rows.slice().sort((a, b) => b[g] - a[g]).slice(0, 3).forEach((r, i) => {
-      const it = E('div', 'sv-tri-r');
-      const t = E('div', 'sv-tri-t'); t.append(E('span', null, `${window.SV_ICON[r.key]} ${window.SV_SHORT[r.key]}`), E('b', null, r[g].toFixed(1) + '%'));
-      const bar = E('div', 'sv-bar'); const f = E('i'); f.style.width = r[g] + '%'; f.style.background = dash.colors[gi]; f.style.animationDelay = (gi * 90 + i * 60) + 'ms'; bar.appendChild(f);
-      it.append(t, bar); c.appendChild(it);
-    });
-    if ((orgN[g] || 0) < 20) c.appendChild(E('div', 'sv-tri-note', 'กลุ่มนี้มีผู้ตอบน้อย ควรอ่านเป็นแนวโน้ม'));
-    el.appendChild(c);
+// butterfly
+const bf=document.getElementById('bf');
+topics.slice().sort((a,b)=>Math.abs(b.gap)-Math.abs(a.gap)).forEach(t=>{
+  const box=el('div','bf');const tt=el('div','bf-t',t.icon+' '+t.label);
+  const gp=Math.abs(t.gap);if(gp>=0.1)tt.appendChild(el('span','gap'+(gp>=10?' big':''),'ต่างกัน '+gp.toFixed(1)+' จุด'));
+  const g=el('div','bf-g');
+  [['econ','l','var(--c-econ)'],['agri','r','var(--c-agri)']].forEach(([k,side,col])=>{
+    const other=k==='econ'?t.agri:t.econ;
+    const s=el('div','side '+side+(t[k]<other?' lo':''));const bi=el('i');bi.style.background=col;bi.dataset.w=t[k];bi.dataset.mode='bf';
+    s.append(bi,el('span',null,f1(t[k])));g.appendChild(s);
   });
-});
-
-// butterfly by major
-dash.draw('bf', (el) => {
-  if (window.svState(el, ['byGroup']) !== 'ok') return;
-  const E = window.svEl, rows = dash.data('byGroup').data.slice().sort((a, b) => Math.abs(b.gap) - Math.abs(a.gap));
-  el.replaceChildren(); window.svFirst(el, 'bf');
-  const tip = window.svTip(el);
-  rows.forEach((r) => {
-    const box = E('div', 'sv-bf');
-    const t = E('div', 'sv-bf-t', `${window.SV_ICON[r.key]} ${r.label}`);
-    const gp = Math.abs(r.gap);
-    if (gp >= 0.1) { const b = E('span', 'sv-bf-gap' + (gp >= 10 ? ' is-big' : ''), `ต่างกัน ${gp.toFixed(1)} จุด`); t.appendChild(b); }
-    const g = E('div', 'sv-bf-g');
-    [['econ', 0, true], ['agri', 1, false]].forEach(([k, ci, left]) => {
-      const s = E('div', 'sv-bf-side' + (left ? ' sv-bf-l' : '') + (r[k] < (left ? r.agri : r.econ) ? ' is-lo' : ''));
-      const bar = E('i'); bar.style.width = `calc((100% - 52px) * ${r[k] / 100})`; bar.style.background = dash.colors[ci];
-      s.append(bar, E('span', null, r[k].toFixed(1) + '%'));
-      g.appendChild(s);
-    });
-    box.append(t, g);
-    box.addEventListener('pointermove', (ev) => tip.show(ev, [r.label, `เศรษฐศาสตร์ ${r.econ.toFixed(1)}%`, `ศ.เกษตร/ธุรกิจเกษตร ${r.agri.toFixed(1)}%`]));
-    box.addEventListener('pointerleave', () => tip.hide());
-    el.appendChild(box);
-  });
+  box.append(tt,g);bf.appendChild(box);
 });
 
 // pairs
-dash.draw('pairs', (el) => {
-  if (window.svState(el, ['pairs']) !== 'ok') return;
-  const E = window.svEl, rows = dash.data('pairs').data;
-  el.replaceChildren(); window.svFirst(el, 'pairs');
-  const tip = window.svTip(el);
-  rows.forEach((r, i) => {
-    const c = E('div', 'sv-pair'); c.style.animationDelay = (i * 60) + 'ms';
-    const b = E('div', 'sv-pair-b');
-    b.append(E('div', 'sv-pair-t', `${window.SV_SHORT[r.a]} + ${window.SV_SHORT[r.b]}`), E('div', 'sv-pair-s', `${r.pct.toFixed(1)}% ของผู้ตอบ`));
-    const n = E('div'); n.style.textAlign = 'right'; n.append(E('div', 'sv-pair-n', String(r.count)), E('div', 'sv-pair-s', 'คน'));
-    c.append(E('div', 'sv-pair-ic', `${window.SV_ICON[r.a]}${window.SV_ICON[r.b]}`), b, n);
-    c.addEventListener('pointermove', (ev) => tip.show(ev, [`${window.SV_SHORT[r.a]} + ${window.SV_SHORT[r.b]}`, `${r.count} คนเลือกทั้งสองหัวข้อ (${r.pct.toFixed(1)}%)`]));
-    c.addEventListener('pointerleave', () => tip.hide());
-    el.appendChild(c);
-  });
+const pb=document.getElementById('pairsBox');
+pairs.slice(0,6).forEach((p,i)=>{
+  const c=el('div','pr rv');c.style.transitionDelay=(i%3*100)+'ms';
+  const b=el('div','pr-b');b.append(el('div','pr-t',byKey[p.a].short+' + '+byKey[p.b].short),el('div','pr-s',f1(p.pct)+' ของผู้ตอบ'));
+  const n=el('div');n.append(el('div','pr-n',String(p.count)),el('div','pr-s','คน'));n.style.textAlign='right';
+  c.append(el('div','pr-ic',byKey[p.a].icon+byKey[p.b].icon),b,n);pb.appendChild(c);
 });
-</script>
 
-<script>
-document.querySelectorAll('.sv').forEach((s) => { s.style.setProperty('--sv-c0', dash.colors[0]); s.style.setProperty('--sv-c1', dash.colors[1]); });
-</script>
+// animations
+const countUp=(e)=>{const to=+e.dataset.to,dec=+(e.dataset.dec||0);if(reduce){e.textContent=to.toFixed(dec);return;}const t0=performance.now(),d=1300;const step=(t)=>{const k=Math.min(1,(t-t0)/d);const v=to*(1-Math.pow(1-k,3));e.textContent=v.toFixed(dec);if(k<1)requestAnimationFrame(step);};requestAnimationFrame(step);};
+document.querySelectorAll('[data-count]').forEach(e=>e.dataset.to=totals[e.dataset.count]);
+const fire=(root)=>{
+  root.querySelectorAll('[data-w]').forEach(i=>{i.style.width=i.dataset.mode==='bf'?`calc((100% - 56px) * ${i.dataset.w/100})`:i.dataset.w+'%';});
+  root.querySelectorAll('[data-to]').forEach(e=>{if(!e.dataset.done){e.dataset.done=1;countUp(e);}});
+};
+const io=new IntersectionObserver((es)=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');fire(en.target);io.unobserve(en.target);}}),{threshold:.15});
+document.querySelectorAll('.rv,#orgs,#bf,#rank,.about-card').forEach(e=>io.observe(e));
+window.addEventListener('beforeprint',()=>{document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));fire(document);});
 
-<script>window.dash._runAll();</script>
-</body></html>
+// nav
+const nav=document.getElementById('nav');const hero=document.getElementById('top');
+const onScroll=()=>nav.classList.toggle('is-solid',window.scrollY>hero.offsetHeight*0.8);
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+</script>
+</body>
+</html>
